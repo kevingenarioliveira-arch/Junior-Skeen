@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Junior Skeen | Roupas de fabricação própria</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <strong>JUNIOR SKEEN</strong>
+    <nav>
+    <a href="#colecao">Coleção</a>
+    <a href="#fabrica">Fabricação</a>
+    <a href="#contato">Contato</a></nav>
+    <button onclick="ask()">Pedir orçamento ↗</button>
+  </header>
+
+<main>
+    <div><small>FABRICAÇÃO PRÓPRIA</small>
+    <h1>Do básico<br><em>ao social.</em></h1>
+    <p>Fabricamos e vendemos polos, camisetas básicas, camisas sociais, camisetes femininas, baby looks, calças de brim e jalecos de brim e de enfermagem.</p>
+    <a class="cta" href="#colecao">Ver coleção　↓</a></div>
+  </main>
+
+<section id="colecao">
+    <h2>Nossa coleção</h2>
+    <div class="grid">
+      <button onclick="ask(0)">
+        <img src="polo.webp" alt="">
+        <b aria-hidden="true">↗</b>Polos
+        <span class="descricao">Camiseta de piquê com gola polo e barra nas mangas.</span>
+      </button>
+      <button onclick="ask(1)">
+        <img src="basica.webp" alt="">
+        <b aria-hidden="true">↗</b>Camisetas básicas
+        <span class="descricao">Camiseta de malha fria com barra na gola e nas mangas.</span>
+      </button>
+      <button onclick="ask(2)">
+        <img src="2.jpg" alt="">
+        <b aria-hidden="true">↗</b>Camisas sociais
+        <span class="descricao">Camiseta Pro Fit.</span>
+      </button>
+      <button onclick="ask(3)">
+        <img src="brim.webp" alt="">
+        <b aria-hidden="true">↗</b>Calças de brim
+        <span class="descricao">Calça de brim com acabamento no cós e nas barras.</span>
+      </button>
+      <button onclick="ask(4)">
+        <img src="jaleco-brim.webp" alt="">
+        <b aria-hidden="true">↗</b>Jaleco de brim
+        <span class="descricao">Jaleco de manga longa com bolsos frontais e faixas refletivas.</span>
+      </button>
+      <button onclick="ask(5)">
+        <img src="jaleco-enfermagem.webp" alt="">
+        <b aria-hidden="true">↗</b>Jaleco de enfermagem
+        <span class="descricao">Jaleco branco de manga longa com botões e bolsos frontais.</span>
+      </button>
+      <button onclick="ask(6)">
+        <img src="camisete.webp" alt="">
+        <b aria-hidden="true">↗</b>Camisete feminina
+        <span class="descricao">Camisete de manga curta com gola social e botões frontais.</span>
+      </button>
+      <button onclick="ask(7)">
+        <img src="baby-look.webp" alt="">
+        <b aria-hidden="true">↗</b>Baby look
+        <span class="descricao">Camiseta feminina de manga curta com gola redonda e modelagem ajustada.</span>
+      </button>
+    </div>
+    <p class="aviso"><span>Imagens ilustrativas.</span> Consulte cores, tamanhos e valores pelo WhatsApp.</p>
+  </section>
+
+<section id="fabrica" class="row">
+    <div>
+    <h2>Camisetas personalizadas</h2>
+    <p>Criamos modelos de camisetas e estampas para a sua marca, equipe ou evento. Fazemos a impressão em <span>DTF (adesivo)</span> ou <span>silk</span>.</p>
+    <p><span>Produzimos camisetas em grandes quantidades.</span> Conte sua ideia e informe quantas peças você precisa para receber um orçamento.</p>
+    <button class="cta" onclick="ask(8)">Orçar camisetas personalizadas ↗</button></div>
+    <video controls playsinline preload="metadata" src="silk.mp4"></video>
+  </section>
+
+<footer id="contato">
+    <strong>JUNIOR SKEEN</strong>
+    <a href="https://wa.me/5518997501043">WhatsApp (18) 99750-1043 ↗</a>
+    <a href="https://wa.me/5518997739453">WhatsApp (18) 99773-9453 ↗</a>
+  </footer>
+
+<dialog>
+    <button id="close" aria-label="Fechar" onclick="box.close()">×</button>
+    <h3>Pedir orçamento</h3>
+    <form>
+    <label>Produto<select id="prod">
+        <option>Polos</option>
+        <option>Camisetas básicas</option>
+        <option>Camisas sociais</option>
+        <option>Calças de brim</option>
+        <option>Jaleco de brim</option>
+        <option>Jaleco de enfermagem</option>
+        <option>Camisete feminina</option>
+        <option>Baby look</option>
+        <option>Camisetas personalizadas</option>
+      </select></label>
+    <label>Quantidade de peças<input required type="number" min="1" value="1" id="qty"></label>Escolha um WhatsApp para continuar<button value="18997501043">(18) 99750-1043 ↗</button>
+    <button value="18997739453">(18) 99773-9453 ↗</button></form>
+  </dialog>
+
+</body>
+</html>
